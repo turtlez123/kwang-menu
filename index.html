@@ -16,12 +16,12 @@ footer{text-align:center;padding:28px;color:#6b5544}@media(max-width:560px){.gri
 #abaBtn img{width:42px;height:42px}#abaBtn small{display:block;color:#1b9ac4;font-size:11px;letter-spacing:1px}
 #payModal{position:fixed;inset:0;background:#000e;display:none;z-index:70;align-items:center;justify-content:center;padding:16px}#payModal.open{display:flex}
 .payCard{background:#fff;border-radius:22px;max-width:520px;width:100%;max-height:94vh;overflow:auto;text-align:center;padding:18px;position:relative}
-.payCard img{width:min(88vw,460px);height:auto}.payCard a{display:inline-block;background:#003a70;color:#fff;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:999px;margin:8px}
+.payCard img{display:block;margin:0 auto;width:min(88vw,460px);height:auto}.payCard a{display:inline-block;background:#003a70;color:#fff;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:999px;margin:8px}
 #payClose{position:absolute;top:10px;right:12px;border:0;background:#eee;width:42px;height:42px;border-radius:50%;font-size:26px;cursor:pointer}
 @media(max-width:560px){#abaBtn{top:8px;right:8px;padding:5px 7px}#abaBtn img{width:34px;height:34px}header{padding-right:92px}}
 </style></head><body>
 <button id="abaBtn" onclick="openPay()" aria-label="Press to pay with ABA PAY"><img src="images/aba-pay-qr.png" alt="ABA PAY QR"><span>ABA PAY<small>PRESS TO PAY</small></span></button>
-<div id="payModal" role="dialog" aria-modal="true" aria-label="ABA PAY QR payment"><div class="payCard"><button id="payClose" onclick="closePay()" aria-label="Close">×</button><h2 style="color:#003a70;margin:4px">ABA PAY</h2><div>Scan. Pay. Done.</div><img src="images/aba-pay-card.png" alt="ABA PAY QR HENG SOKKUONG MID 126032016073459"><div><b>HENG SOKKUONG</b><br>MID: 126032016073459</div><a href="images/aba-pay-card.png" download="KWANG-ABA-PAY-HENG-SOKKUONG.png">⬇ Download QR picture to pay</a></div></div>
+<div id="payModal" role="dialog" aria-modal="true" aria-label="ABA PAY QR payment"><div class="payCard"><button id="payClose" onclick="closePay()" aria-label="Close">×</button><img src="images/aba-pay-card.png" alt="ABA PAY QR HENG SOKKUONG MID 126032016073459"><a href="images/aba-pay-card.png" download="KWANG-ABA-PAY-HENG-SOKKUONG.png">⬇ Download QR picture to pay</a></div></div>
 <header><h1>KWANG</h1><div class="sub">Online Menu • Street 113, 304, Phnom Penh<br>Daily 10:00 AM - 1:00 AM</div>
 <div class="btns"><a class="btn" href="tel:+85569232143">📞 069 232 143</a>
 <a class="btn alt" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac">📍 Google Location</a>
