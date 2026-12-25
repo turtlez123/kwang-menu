@@ -179,6 +179,21 @@
       "currency": "KHR",
       "image": "images/dish-17.jpg",
       "available": true
+    },
+    {
+      "id": 18,
+      "khmer": "សម្លស្លឹកគ្រៃគ្រឿងសមុទ្រ (ហឹរ)",
+      "english": "Lemongrass Seafood Soup (Spicy)",
+      "category": "Soup",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-18.jpg",
+      "available": true,
+      "options": [
+        "Spicy",
+        "Non-spicy"
+      ],
+      "note": "Non-spicy version available"
     }
   ]
 }
