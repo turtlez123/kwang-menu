@@ -1,0 +1,184 @@
+{
+  "business": {
+    "name": "KWANG",
+    "phone_display": "069 232 143",
+    "phone_link": "+85569232143",
+    "address": "Street 113, 304, Phnom Penh",
+    "hours": "Daily 10:00 AM - 1:00 AM",
+    "maps_url": "https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac",
+    "reviews_url": "https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac",
+    "note": "Reviews button opens Google Maps listing; direct write-review Place ID to confirm."
+  },
+  "items": [
+    {
+      "id": 1,
+      "khmer": "បាយម្រះព្រៅសាច់ជ្រូក (សាច់គោ សាច់មាន់) ពងក្រឡុក",
+      "english": "Basil Rice with Pork (Beef / Chicken) and Omelette",
+      "category": "Rice",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-01.jpg",
+      "available": true
+    },
+    {
+      "id": 2,
+      "khmer": "មីឆាសាច់គោ",
+      "english": "Beef Fried Noodles",
+      "category": "Noodles",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-02.jpg",
+      "available": true
+    },
+    {
+      "id": 3,
+      "khmer": "បាយឆាសាច់ បង្គារ ឬគ្រឿងសមុទ្រ",
+      "english": "Shrimp / Seafood Fried Rice",
+      "category": "Rice",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-03.jpg",
+      "available": true
+    },
+    {
+      "id": 4,
+      "khmer": "បាយឆាសាច់គោ",
+      "english": "Beef Fried Rice",
+      "category": "Rice",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-04.jpg",
+      "available": true
+    },
+    {
+      "id": 5,
+      "khmer": "ស្លាបមាន់បំពង",
+      "english": "Fried Chicken Wings",
+      "category": "Chicken",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-05.jpg",
+      "available": true
+    },
+    {
+      "id": 6,
+      "khmer": "បាយម្រះព្រៅ សាច់គោពងចៀន",
+      "english": "Basil Beef Rice with Fried Egg",
+      "category": "Rice",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-06.jpg",
+      "available": true
+    },
+    {
+      "id": 7,
+      "khmer": "បាយម្រះព្រៅ សាច់ជ្រូកពងចៀន",
+      "english": "Basil Pork Rice with Fried Egg",
+      "category": "Rice",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-07.jpg",
+      "available": true
+    },
+    {
+      "id": 8,
+      "khmer": "គុយទាវកាត់ ឆាសាច់គោ",
+      "english": "Stir-Fried Flat Noodles with Beef",
+      "category": "Noodles",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-08.jpg",
+      "available": true
+    },
+    {
+      "id": 9,
+      "khmer": "បាយម្រះព្រៅ សាច់មាន់ពងចៀន",
+      "english": "Basil Chicken Rice with Fried Egg",
+      "category": "Rice",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-09.jpg",
+      "available": true
+    },
+    {
+      "id": 10,
+      "khmer": "ស្លាបមាន់បំពង",
+      "english": "Fried Chicken Wings",
+      "category": "Chicken",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-10.jpg",
+      "available": true
+    },
+    {
+      "id": 11,
+      "khmer": "ញ៉ាំមីគ្រឿងសមុទ្រ",
+      "english": "Spicy Seafood Noodle Salad",
+      "category": "Salad",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-11.jpg",
+      "available": true
+    },
+    {
+      "id": 12,
+      "khmer": "ញ៉ាំមីសួគ្រឿងសមុទ្រ",
+      "english": "Spicy Seafood Glass Noodle Salad",
+      "category": "Salad",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-12.jpg",
+      "available": true
+    },
+    {
+      "id": 13,
+      "khmer": "ឡាបកង្កែប (?)",
+      "english": "Frog Larb (to confirm)",
+      "category": "Larb",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-13.jpg",
+      "available": true
+    },
+    {
+      "id": 14,
+      "khmer": "ឡាបសាច់ជ្រូក",
+      "english": "Pork Larb",
+      "category": "Larb",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-14.jpg",
+      "available": true
+    },
+    {
+      "id": 15,
+      "khmer": "ឡាបសាច់គោ",
+      "english": "Beef Larb",
+      "category": "Larb",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-15.jpg",
+      "available": true
+    },
+    {
+      "id": 16,
+      "khmer": "ជើងមាន់បំពង",
+      "english": "Fried Chicken Feet",
+      "category": "Chicken",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-16.jpg",
+      "available": true
+    },
+    {
+      "id": 17,
+      "khmer": "កជ្រូកអាំង",
+      "english": "Grilled Pork Neck",
+      "category": "Grill",
+      "price": null,
+      "currency": "KHR",
+      "image": "images/dish-17.jpg",
+      "available": true
+    }
+  ]
+}

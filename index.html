@@ -1,0 +1,28 @@
+<!doctype html><html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KWANG Menu | 069 232 143</title><meta name="description" content="KWANG online menu, Street 113 Phnom Penh. Call 069 232 143.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans Khmer',sans-serif;background:#fff8ef;color:#2b1608}
+header{background:linear-gradient(135deg,#35124d,#7a1f1f);color:#fff;padding:28px 18px;text-align:center}
+h1{font-size:52px;letter-spacing:8px;margin:0;color:#ffb26b}.sub{opacity:.92}.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+a.btn{background:#ffb26b;color:#2b1608;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:999px}a.btn.alt{background:#fff}
+nav{position:sticky;top:0;background:#fff8eff2;padding:10px;display:flex;gap:8px;overflow:auto;z-index:2}nav button{border:1px solid #e5c9a8;background:#fff;border-radius:999px;padding:8px 14px;font-weight:600}nav button.on{background:#7a1f1f;color:#fff}
+main{max-width:1100px;margin:auto;padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 18px #0001}.card img{width:100%;height:165px;object-fit:cover;display:block}
+.txt{padding:13px}.kh{font-size:19px;font-weight:800;line-height:1.35}.en{color:#6b5544;margin-top:4px}.price{margin-top:9px;font-weight:800;color:#7a1f1f}
+footer{text-align:center;padding:28px;color:#6b5544}@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card img{height:115px}h1{font-size:40px}}
+</style></head><body>
+<header><h1>KWANG</h1><div class="sub">Online Menu • Street 113, 304, Phnom Penh<br>Daily 10:00 AM - 1:00 AM</div>
+<div class="btns"><a class="btn" href="tel:+85569232143">📞 069 232 143</a>
+<a class="btn alt" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac">📍 Google Location</a>
+<a class="btn alt" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac">⭐ Google Reviews</a></div></header>
+<nav id="cats"></nav><main><div class="grid" id="grid"></div></main>
+<footer>KWANG • Prices coming soon • Call <a href="tel:+85569232143">069 232 143</a></footer>
+<script>
+let DATA,cat='All';
+fetch('menu.json').then(r=>r.json()).then(d=>{DATA=d;renderCats();render()});
+function renderCats(){let cats=['All',...new Set(DATA.items.map(x=>x.category))];
+document.getElementById('cats').innerHTML=cats.map(c=>`<button class="${c==cat?'on':''}" onclick="cat='${c}';renderCats();render()">${c}</button>`).join('')}
+function render(){document.getElementById('grid').innerHTML=DATA.items.filter(x=>x.available&&(cat=='All'||x.category==cat)).map(x=>`
+<article class="card"><img loading="lazy" src="${x.image}" alt="${x.english}"><div class="txt"><div class="kh">${x.khmer}</div><div class="en">${x.english}</div>
+<div class="price">${x.price?x.price.toLocaleString()+' '+(x.currency=='KHR'?'៛':'$'):'Price coming soon'}</div></div></article>`).join('')}
+</script></body></html>
