@@ -6,8 +6,8 @@
     "address": "Street 113, 304, Phnom Penh",
     "hours": "Daily 10:00 AM - 1:00 AM",
     "maps_url": "https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac",
-    "reviews_url": "https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac",
-    "note": "Reviews button opens Google Maps listing; direct write-review Place ID to confirm."
+    "reviews_url": "https://search.google.com/local/writereview?placeid=ChIJCUd-eABRCTERrKvijVYKsx8",
+    "note": "Google Reviews button opens direct write-review page decoded from poster QR."
   },
   "items": [
     {
