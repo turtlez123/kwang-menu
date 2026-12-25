@@ -11,7 +11,17 @@ main{max-width:1100px;margin:auto;padding:16px}.grid{display:grid;grid-template-
 #lightbox{position:fixed;inset:0;background:#000e;display:none;z-index:50;align-items:center;justify-content:center;flex-direction:column;padding:18px}#lightbox.open{display:flex}#lightbox img{max-width:min(96vw,1100px);max-height:78vh;object-fit:contain;border-radius:14px}#lbCap{color:#fff;text-align:center;margin-top:12px;font-size:18px;line-height:1.4}.lbBtn{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:#fffc;font-size:34px;cursor:pointer}#lbPrev{left:12px}#lbNext{right:12px}#lbClose{top:16px;right:16px;transform:none;font-size:28px}
 .txt{padding:13px}.kh{font-size:19px;font-weight:800;line-height:1.35}.en{color:#6b5544;margin-top:4px}.price{margin-top:9px;font-weight:800;color:#7a1f1f}
 footer{text-align:center;padding:28px;color:#6b5544}@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:10px}.card img{height:115px}h1{font-size:40px}}
+
+#abaBtn{position:fixed;top:12px;right:12px;z-index:60;background:#fff;color:#003a70;border:3px solid #1b9ac4;border-radius:16px;padding:7px 10px;font-weight:900;box-shadow:0 6px 20px #0005;cursor:pointer;display:flex;align-items:center;gap:8px}
+#abaBtn img{width:42px;height:42px}#abaBtn small{display:block;color:#1b9ac4;font-size:11px;letter-spacing:1px}
+#payModal{position:fixed;inset:0;background:#000e;display:none;z-index:70;align-items:center;justify-content:center;padding:16px}#payModal.open{display:flex}
+.payCard{background:#fff;border-radius:22px;max-width:520px;width:100%;max-height:94vh;overflow:auto;text-align:center;padding:18px;position:relative}
+.payCard img{width:min(88vw,460px);height:auto}.payCard a{display:inline-block;background:#003a70;color:#fff;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:999px;margin:8px}
+#payClose{position:absolute;top:10px;right:12px;border:0;background:#eee;width:42px;height:42px;border-radius:50%;font-size:26px;cursor:pointer}
+@media(max-width:560px){#abaBtn{top:8px;right:8px;padding:5px 7px}#abaBtn img{width:34px;height:34px}header{padding-right:92px}}
 </style></head><body>
+<button id="abaBtn" onclick="openPay()" aria-label="Press to pay with ABA PAY"><img src="images/aba-pay-qr.png" alt="ABA PAY QR"><span>ABA PAY<small>PRESS TO PAY</small></span></button>
+<div id="payModal" role="dialog" aria-modal="true" aria-label="ABA PAY QR payment"><div class="payCard"><button id="payClose" onclick="closePay()" aria-label="Close">×</button><h2 style="color:#003a70;margin:4px">ABA PAY</h2><div>Scan. Pay. Done.</div><img src="images/aba-pay-card.png" alt="ABA PAY QR HENG SOKKUONG MID 126032016073459"><div><b>HENG SOKKUONG</b><br>MID: 126032016073459</div><a href="images/aba-pay-card.png" download="KWANG-ABA-PAY-HENG-SOKKUONG.png">⬇ Download QR picture to pay</a></div></div>
 <header><h1>KWANG</h1><div class="sub">Online Menu • Street 113, 304, Phnom Penh<br>Daily 10:00 AM - 1:00 AM</div>
 <div class="btns"><a class="btn" href="tel:+85569232143">📞 069 232 143</a>
 <a class="btn alt" target="_blank" rel="noopener" href="https://maps.app.goo.gl/9BPDencFPTpTCimB8?g_st=ac">📍 Google Location</a>
@@ -36,4 +46,5 @@ document.getElementById('lbClose').onclick=closeLB;document.getElementById('lbPr
 document.getElementById('lightbox').addEventListener('click',e=>{if(e.target.id=='lightbox')closeLB()});
 document.addEventListener('keydown',e=>{if(!document.getElementById('lightbox').classList.contains('open'))return;if(e.key=='Escape')closeLB();if(e.key=='ArrowLeft')stepLB(-1);if(e.key=='ArrowRight')stepLB(1)});
 let touchX=null;document.getElementById('lightbox').addEventListener('touchstart',e=>touchX=e.touches[0].clientX);document.getElementById('lightbox').addEventListener('touchend',e=>{if(touchX===null)return;let dx=e.changedTouches[0].clientX-touchX;if(Math.abs(dx)>50)stepLB(dx<0?1:-1);touchX=null});
+function openPay(){document.getElementById('payModal').classList.add('open');document.body.style.overflow='hidden'}function closePay(){document.getElementById('payModal').classList.remove('open');document.body.style.overflow=''}document.getElementById('payModal').addEventListener('click',e=>{if(e.target.id=='payModal')closePay()});document.addEventListener('keydown',e=>{if(e.key=='Escape')closePay()});
 </script></body></html>
